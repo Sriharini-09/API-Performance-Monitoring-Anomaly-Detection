@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+requests
+APScheduler
+pandas
+numpy
+scikit-learn
+streamlit
+streamlit-autorefresh
+pytest
+httpx
+google-genai
+python-dotenv
